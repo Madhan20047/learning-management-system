@@ -1,4 +1,4 @@
-# 🎓 Learning Management System (LMS) Backend
+# 🎓 KORSIVO (LMS) Backend
 
 
 
